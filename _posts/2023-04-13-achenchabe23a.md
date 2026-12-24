@@ -17,6 +17,7 @@ abstract: "In numerous applications, for instance in predictive\r maintenance, t
   ECOTS scenario.Among the\r wide variety of applications that this new approach\r
   opens up, we develop here a predictive maintenance\r use case that optimizes alarm
   triggering times, thus\r demonstrating the power of this new approach. "
+section: Contributed Papers
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 publisher: PMLR

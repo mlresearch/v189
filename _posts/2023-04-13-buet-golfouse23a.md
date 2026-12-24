@@ -16,6 +16,7 @@ abstract: "This paper considers multi-objective reinforcement\r learning (MORL) 
   based on planning under a\r preference-dependent policy and learning the\r multi-dimensional
   value function under said\r policy. Finally, the performance and effectiveness\r
   of our method are demonstrated in experiments run on\r different domains."
+section: Contributed Papers
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 publisher: PMLR

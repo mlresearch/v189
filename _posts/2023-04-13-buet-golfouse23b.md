@@ -16,6 +16,7 @@ abstract: "Previous literature has shown that bias mitigating\r algorithms were 
   out to the key (but asymmetric) role played by class\r imbalance. To summarise,
   learning fairness without\r having access to enough category-level samples is\r
   hard, and a simple numerical experiment shows that\r it can lead to spurious results."
+section: Contributed Papers
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 publisher: PMLR

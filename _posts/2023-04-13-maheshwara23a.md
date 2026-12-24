@@ -11,6 +11,7 @@ abstract: "This paper presents a robust approach for learning\r from noisy pairw
   robust classifiers in this setting. We\r experimentally show that the proposed approach\r
   RoLNiP outperforms the robust state-of-the-art\r methods for learning with noisy
   pairwise\r comparisons."
+section: Contributed Papers
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 publisher: PMLR

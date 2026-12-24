@@ -14,6 +14,7 @@ abstract: " We investigate adaptive layer-wise graph\r convolution in deep GCN m
   oversmoothing. Further, we demonstrate that analysis\r of coefficients of layer-wise
   generalized Pageranks\r allows us to qualitatively understand convolution at\r each
   layer enabling model interpretations."
+section: Contributed Papers
 layout: inproceedings
 series: Proceedings of Machine Learning Research
 publisher: PMLR
