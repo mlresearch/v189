@@ -3,7 +3,7 @@ title: "RoLNiP: Robust Learning Using Noisy Pairwise\r Comparisons"
 crossref: acml22
 abstract: "This paper presents a robust approach for learning\r from noisy pairwise
   comparisons. We propose\r sufficient conditions on the loss function under\r which
-  the risk minimization frame- work becomes\r robust to noise in the pairwise similar
+  the risk minimization framework becomes\r robust to noise in the pairwise similar
   dissimilar\r data. Our approach does not require the knowledge of\r noise rate in
   the uniform noise case. In the case of\r conditional noise, the proposed method
   depends on\r the noise rates. For such cases, we offer a provably\r correct approach
