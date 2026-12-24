@@ -2,8 +2,6 @@
 booktitle: "Proceedings of The 14th Asian Conference on Machine\r Learning"
 shortname: ACML
 sections:
-- name: Preface
-  title: Preface
 - name: Contributed Papers
   title: Contributed Papers
 volume: '189'
