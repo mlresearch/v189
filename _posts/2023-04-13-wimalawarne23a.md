@@ -1,18 +1,18 @@
 ---
-title: "Layer-wise Adaptive Graph Convolution Networks Using\r Generalized Pagerank"
+title: "Layer-wise Adaptive Graph Convolution Networks Using Generalized Pagerank"
 crossref: acml22
-abstract: " We investigate adaptive layer-wise graph\r convolution in deep GCN models.
-  We propose AdaGPR to\r learn generalized Pageranks at each layer of a GCNII\r network
-  to induce adaptive convolution. We show that\r the generalization bound for AdaGPR
-  is bounded by a\r polynomial of the eigenvalue spectrum of the\r normalized adjacency
-  matrix in the order of the\r number of generalized Pagerank coefficients.  By\r
-  analysing the generalization bounds we show that\r oversmoothing depends on both
-  the convolutions by\r the higher orders of the normalized adjacency matrix\r and
-  the depth of the model.  We performed\r evaluations on node-classification using
-  benchmark\r real data and show that AdaGPR provides improved\r accuracies compared
-  to existing graph convolution\r networks while demonstrating robustness against\r
-  oversmoothing. Further, we demonstrate that analysis\r of coefficients of layer-wise
-  generalized Pageranks\r allows us to qualitatively understand convolution at\r each
+abstract: " We investigate adaptive layer-wise graph convolution in deep GCN models.
+  We propose AdaGPR to learn generalized Pageranks at each layer of a GCNII network
+  to induce adaptive convolution. We show that the generalization bound for AdaGPR
+  is bounded by a polynomial of the eigenvalue spectrum of the normalized adjacency
+  matrix in the order of the number of generalized Pagerank coefficients.  By
+  analysing the generalization bounds we show that oversmoothing depends on both
+  the convolutions by the higher orders of the normalized adjacency matrix and
+  the depth of the model.  We performed evaluations on node-classification using
+  benchmark real data and show that AdaGPR provides improved accuracies compared
+  to existing graph convolution networks while demonstrating robustness against
+  oversmoothing. Further, we demonstrate that analysis of coefficients of layer-wise
+  generalized Pageranks allows us to qualitatively understand convolution at each
   layer enabling model interpretations."
 section: Contributed Papers
 layout: inproceedings
@@ -21,7 +21,7 @@ publisher: PMLR
 issn: 2640-3498
 id: wimalawarne23a
 month: 0
-tex_title: "Layer-wise Adaptive Graph Convolution Networks Using\r Generalized Pagerank"
+tex_title: "Layer-wise Adaptive Graph Convolution Networks Using Generalized Pagerank"
 firstpage: 1117
 lastpage: 1132
 page: 1117-1132
@@ -35,7 +35,7 @@ author:
   family: Suzuki
 date: 2023-04-13
 address:
-container-title: "Proceedings of The 14th Asian Conference on Machine\r Learning"
+container-title: "Proceedings of The 14th Asian Conference on Machine Learning"
 volume: '189'
 genre: inproceedings
 issued:
